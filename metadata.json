@@ -1,0 +1,6 @@
+{
+  "name": "Resume Screening Agent",
+  "description": "AI-powered resume screening agent that filters, ranks, and analyzes resumes against job requirements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
